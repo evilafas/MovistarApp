@@ -1,9 +1,9 @@
-package com.movistar.UI;
+package UI;
 
 import net.serenitybdd.screenplay.targets.Target;
 import org.openqa.selenium.By;
 
-public class HelpMenu {
+public class Help_Menu {
 
     public static final Target TITULO_MENU_AYUDA = Target.the("Titulo del menu de ayuda").located(By.xpath("//*[@text='¿Necesitas ayuda?']"));
     public static final Target OPTION_WELLCOME_MI_MOVISTAR = Target.the("Opcion de Bienvenido a Mi Movistar").located(By.xpath("//*[@text='Bienvenido a la App Mi Movistar']"));

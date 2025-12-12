@@ -1,4 +1,4 @@
-package com.movistar.UI;
+package UI;
 import net.serenitybdd.screenplay.targets.Target;
 import org.openqa.selenium.By;
 public class PortabilityUI {

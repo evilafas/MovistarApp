@@ -1,4 +1,4 @@
-package com.movistar.tasks;
+package TASK;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Task;
 import static org.hamcrest.MatcherAssert.assertThat;

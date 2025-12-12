@@ -1,6 +1,6 @@
 package com.movistar.stepDefinitions;
-import com.movistar.driver.AppiumAndroidDriver;
-import com.movistar.tasks.*;
+import TASK.*;
+import driver.AppiumAndroidDriver;
 import cucumber.api.DataTable;
 import cucumber.api.java.Before;
 import cucumber.api.java.en.*;
@@ -15,9 +15,9 @@ import java.util.List;
 import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import static com.movistar.UI.HelpMenu.*;
-import static com.movistar.UI.PortabilityUI.*;
-import static com.movistar.UI.PublicSitePageUI.*;
+import static UI.Help_Menu.*;
+import static UI.PortabilityUI.*;
+import static UI.PublicSitePageUI.*;
 import static net.serenitybdd.screenplay.actors.OnStage.theActorInTheSpotlight;
 import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisible;
 

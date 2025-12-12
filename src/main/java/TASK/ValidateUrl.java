@@ -1,8 +1,8 @@
-package com.movistar.tasks;
+package TASK;
 
-import static com.movistar.UI.PublicSitePageUI.*;
+import static UI.PublicSitePageUI.*;
 
-import com.movistar.driver.AppiumAndroidDriver;
+import driver.AppiumAndroidDriver;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Task;
 

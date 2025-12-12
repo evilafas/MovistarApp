@@ -1,4 +1,4 @@
-package com.movistar.tasks;
+package TASK;
 
 import io.appium.java_client.AppiumDriver;
 import io.appium.java_client.TouchAction;
